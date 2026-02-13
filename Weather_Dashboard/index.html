@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <link rel="shortcut icon" href="./images/title.png" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>⛅ Weather Dashboard</h1>
+        <p>This is real time weather dashboard</p>
+      </div>
+
+      <div class="search-box">
+        <input
+          id="cityInput"
+          type="text"
+          value="kadapa"
+          placeholder="Search city.."
+        />
+        <button onclick="searchAndLoadweather()">search</button>
+      </div>
+      <div id="errorMsg" class="error"></div>
+      <div id="loading" class="loading">Loading weather data...</div>
+      <div class="weatherContent" id="weatherContent">
+        <div class="current-weather">
+          <div>
+            <div class="location" id="location"></div>
+            <div class="date" id="date"></div>
+          </div>
+          <div class="current-main">
+            <div class="weather-icon" id="currentIcon">☀️</div>
+            <div>
+              <div class="temperature" id="temperature">25</div>
+              <div class="description" id="description">cloudy</div>
+            </div>
+          </div>
+          <div class="weather-details">
+            <div class="detail-item">
+              <div class="label">Feels like</div>
+              <div class="value" id="feelslike">25</div>
+            </div>
+            <div class="detail-item">
+              <div class="label">Humidity</div>
+              <div class="value" id="humidity">26</div>
+            </div>
+            <div class="detail-item">
+              <div class="label">Wind speed</div>
+              <div class="value" id="windspeed">73</div>
+            </div>
+            <div class="detail-item">
+              <div class="label">Pressure</div>
+              <div class="value" id="pressure">15</div>
+            </div>
+          </div>
+        </div>
+        <div class="forecast-section">
+          <h2>Hourly Forecast</h2>
+          <div class="hourly-forecast" id="hourlyForecast"></div>
+        </div>
+
+        <div class="forecast-section">
+          <h2>7-days forecast</h2>
+          <div class="days-forecast" id="daysForecast"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

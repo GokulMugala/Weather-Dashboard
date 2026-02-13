@@ -1,0 +1,121 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(180deg, #d0ece4, #84a7c1);
+min-height: 100vh;
+color: #333;
+padding: 20px;
+}
+.container {
+max-width: 1200px;
+margin: auto;
+}
+.header {
+text-align: center;
+color: rgb(32, 87, 189);
+margin-bottom: 50px;
+}
+.header h1 {
+font-size: 40px;
+margin-bottom: 20px;
+}
+.header p {
+color: rgb(91, 13, 208);
+}
+.search-box {
+display: flex;
+justify-content: center;
+gap: 15px;
+margin-bottom: 30px;
+}
+.search-box input {
+padding: 10px 20px;
+width: 300px;
+font-size: 20px;
+border-radius: 25px;
+border: none;
+outline: none;
+}
+.search-box button {
+padding: 10px 30px;
+background-color: lightgreen;
+font-size: 30px;
+border-radius: 25px;
+border: none;
+}
+.current-weather,
+.forecast-section {
+background: rgba(255, 255, 255, 0.7);
+border-radius: 15px;
+padding: 30px;
+margin-bottom: 20px;
+box-shadow: 0 10px 30px green;
+}
+.current-main,
+.weather-icon {
+font-size: 75px;
+}
+.current-main {
+display: flex;
+align-items: center;
+gap: 10px;
+margin-bottom: 10px;
+}
+.temperature {
+font-size: 60px;
+color: darkolivegreen;
+text-transform: capitalize;
+}
+.description {
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+text-transform: capitalize;
+}
+.weather-details {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+gap: 10px;
+}
+.detail-item {
+background-color: rgb(85, 196, 191);
+padding: 10px;
+border-radius: 25px;
+text-align: center;
+}
+.label {
+color: blue;
+font-size: 20px;
+}
+.value {
+font-size: 20px;
+font-weight: bold;
+}
+.hourly-forecast {
+display: flex;
+justify-content: space-between;
+gap: 30px;
+overflow-x: scroll;
+}
+.days-forecast {
+display: flex;
+justify-content: space-between;
+gap: 30px;
+}
+
+.loading {
+text-align: center;
+font-size: 20px;
+padding: 30px;
+font-weight: bold;
+}
+.error {
+text-align: center;
+border-radius: 20px;
+padding: 15px;
+background: red;
+font-size: 15px;
+} 
